@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93361361989",
+    "project_id": "detection-corp",
+    "storage_bucket": "detection-corp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93361361989:android:59d43a7e645a5823b83f2c",
+        "android_client_info": {
+          "package_name": "com.example.detectioncorp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRq5Sg4EWHhfy0mkRDLnsvMSnCWTtg7dI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
